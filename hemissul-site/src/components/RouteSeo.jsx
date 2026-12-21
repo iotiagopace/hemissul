@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { SITE } from '../config/site'
 import { useLocation } from 'react-router-dom'
 import { findPost } from '../content/posts'
 
@@ -184,14 +185,14 @@ const localBusinessSchema = {
     {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-      opens: '08:00',
-      closes: '18:00',
+      opens: SITE.hours.weekday.opens,
+      closes: SITE.hours.weekday.closes,
     },
     {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: 'Saturday',
-      opens: '08:00',
-      closes: '12:00',
+      opens: SITE.hours.saturday.opens,
+      closes: SITE.hours.saturday.closes,
     },
   ],
   priceRange: '$$',

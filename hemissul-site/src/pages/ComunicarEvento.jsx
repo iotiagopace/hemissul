@@ -1,4 +1,5 @@
 import { AlertTriangle, Car, ShieldAlert, Phone } from 'lucide-react'
+import { SITE } from '../config/site'
 import FadeIn from '../components/FadeIn'
 
 const colisaoPassos = [
@@ -46,6 +47,10 @@ export default function ComunicarEvento() {
                 Pronta resposta (WhatsApp)
               </a>
             </div>
+            <p className="home-section__copy">
+              O setor de sinistro atende de segunda a sexta, das {SITE.hours.claims.label}.
+              A assistência 24h está disponível todos os dias.
+            </p>
           </FadeIn>
         </div>
       </header>

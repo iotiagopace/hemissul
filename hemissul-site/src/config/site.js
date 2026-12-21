@@ -1,3 +1,12 @@
+function formatTime(time) {
+  const [hour, minutes] = time.split(':')
+  return `${Number(hour)}h${minutes === '00' ? '' : minutes}`
+}
+
+function timeRange(opens, closes) {
+  return { opens, closes, label: `${formatTime(opens)} às ${formatTime(closes)}` }
+}
+
 export const SITE = {
   name: 'Hemissul',
   legalName: 'Hemissul - Associação de Proteção Patrimonial Mutualista',
@@ -5,7 +14,11 @@ export const SITE = {
   siteUrl: 'https://www.hemissul.com.br',
   email: 'contato@hemissul.com.br',
   address: 'Av. Mário Homem de Melo, 3999, Buritis, Boa Vista/RR, CEP 69309-198',
-  hours: 'Seg a Sex, 8h às 18h · Sáb, 8h às 12h',
+  hours: {
+    weekday: timeRange('08:00', '18:24'),
+    saturday: timeRange('08:00', '17:24'),
+    claims: timeRange('08:00', '18:24'),
+  },
   units: [
     {
       name: 'Boa Vista · Sede',

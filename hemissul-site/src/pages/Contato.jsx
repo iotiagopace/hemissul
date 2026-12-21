@@ -1,4 +1,5 @@
 import { Mail, Clock3, Phone, ShieldAlert, Banknote, Megaphone } from 'lucide-react'
+import { SITE } from '../config/site'
 import FadeIn from '../components/FadeIn'
 import { WhatsappIcon, InstagramIcon, FacebookIcon, YoutubeIcon, LinkedInIcon } from '../components/SocialIcons'
 
@@ -126,10 +127,21 @@ export default function Contato() {
               <br />
               Boa Vista/RR, CEP 69309-198
             </address>
-            <p className="home-section__copy">
-              Segunda a sexta, 8h às 18h. Sábado, 8h às 12h. A assistência 24
-              horas opera todos os dias.
-            </p>
+            <dl className="info-list">
+              <div>
+                <dt>Atendimento geral</dt>
+                <dd>Segunda a sexta, das {SITE.hours.weekday.label}</dd>
+                <dd>Sábados, das {SITE.hours.saturday.label}</dd>
+              </div>
+              <div>
+                <dt>Setor de sinistro</dt>
+                <dd>Segunda a sexta, das {SITE.hours.claims.label}</dd>
+              </div>
+              <div>
+                <dt>Assistência 24h</dt>
+                <dd>Todos os dias, 24 horas por dia</dd>
+              </div>
+            </dl>
             <a
               className="type-link"
               href="mailto:contato@hemissul.com.br"

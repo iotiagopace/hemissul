@@ -1,12 +1,13 @@
 import { Mail, MapPin, Phone, Clock3, Navigation } from 'lucide-react'
+import { SITE } from '../config/site'
 import FadeIn from '../components/FadeIn'
 import { WhatsappIcon } from '../components/SocialIcons'
 import sedeImg from '../assets/fotos-reais/sede-fachada.jpg'
 import sedeImg2 from '../assets/fotos-reais/fachada-hemissul.webp'
 
 const horarios = [
-  ['Segunda a sexta', '8h às 18h'],
-  ['Sábado', '8h às 12h'],
+  ['Segunda a sexta', SITE.hours.weekday.label],
+  ['Sábado', SITE.hours.saturday.label],
   ['Domingo', 'Fechado para atendimento presencial'],
 ]
 
@@ -153,8 +154,9 @@ export default function BoaVistaRR() {
             </h2>
             <p className="home-section__copy">
               O atendimento presencial é dedicado para cotação, adesão,
-              vistorias e suporte. A assistência 24 horas funciona todos os dias
-              pelo telefone.
+              vistorias e suporte. O setor de sinistro atende de segunda a sexta,
+              das {SITE.hours.claims.label}. A assistência 24 horas funciona
+              todos os dias pelo telefone.
             </p>
           </FadeIn>
 

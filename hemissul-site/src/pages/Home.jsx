@@ -615,7 +615,20 @@ export default function Home({ clock }) {
                 </a>
               </p>
               <p>
-                <Clock3 size={18} aria-hidden="true" /> {SITE.hours}
+                <Clock3 size={18} aria-hidden="true" />
+                <span>
+                  Segunda a sexta, das {SITE.hours.weekday.label}
+                  <br />
+                  Sábados, das {SITE.hours.saturday.label}
+                </span>
+              </p>
+              <p>
+                <Clock3 size={18} aria-hidden="true" />
+                <span>
+                  <strong>Setor de sinistro</strong>
+                  <br />
+                  Segunda a sexta, das {SITE.hours.claims.label}
+                </span>
               </p>
             </div>
           </FadeIn>
